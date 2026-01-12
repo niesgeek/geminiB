@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/*"
+  to = "https://iouedu-gb2a.hf.space/:splat"
+  status = 200
